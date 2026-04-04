@@ -1,0 +1,82 @@
+/* src/styles/OrderForm.css */
+.order-form h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+}
+
+.order-items {
+  background: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.item-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.item-emoji {
+  font-size: 24px;
+}
+
+.item-name {
+  font-weight: 600;
+  color: #333;
+}
+
+.item-price {
+  font-size: 12px;
+  color: #666;
+}
+
+.quantity-input {
+  width: 60px;
+  text-align: center;
+}
+
+.btn-submit {
+  width: 100%;
+  background: #8B4513;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.btn-submit:hover:not(:disabled) {
+  background: #A0522D;
+}
+
+.btn-submit:disabled {
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .order-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .quantity-input {
+    align-self: flex-end;
+  }
+}

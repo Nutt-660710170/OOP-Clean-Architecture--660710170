@@ -1,0 +1,76 @@
+/* src/styles/CoffeeMenu.css */
+.coffee-menu h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+}
+
+.coffee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+.coffee-card {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.coffee-card:hover {
+  border-color: #8B4513;
+  box-shadow: 0 4px 12px rgba(139, 69, 19, 0.2);
+  transform: translateY(-4px);
+}
+
+.coffee-emoji {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.coffee-name {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.coffee-price {
+  color: #8B4513;
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.btn-select {
+  width: 100%;
+  background: #8B4513;
+  color: white;
+  padding: 8px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.btn-select:hover {
+  background: #A0522D;
+  transform: none;
+}
+
+@media (max-width: 768px) {
+  .coffee-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 12px;
+  }
+
+  .coffee-emoji {
+    font-size: 36px;
+  }
+
+  .coffee-name {
+    font-size: 14px;
+  }
+}
